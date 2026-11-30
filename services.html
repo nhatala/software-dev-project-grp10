@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore pet daycare services, prices and opening hours at Paws & Play.">
-    <title>Daycare Services | Paws &amp; Play</title>
+    <meta name="description" content="Explore pet care services, prices and opening hours at Paws & Play.">
+    <title>Services &amp; Pricing | Paws &amp; Play</title>
     <link rel="stylesheet" href="css/styles.css">
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
 </head>
@@ -14,8 +14,8 @@
     <main>
         <!-- Page heading banner -->
         <section class="page-banner">
-            <h1>Our daycare services</h1>
-            <p>Safe, supervised, and fun daily play environments.</p>
+            <h1>Services &amp; Pricing</h1>
+            <p>Explore our pet care services, estimated durations and base prices.</p>
         </section>
 
         <!-- Navigation bar and demo account badge -->
@@ -25,7 +25,7 @@
             <nav class="nav" aria-label="Main navigation">
                 <ul class="nav-list">
                     <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
-                    <li class="nav-item"><a href="services.html" class="nav-link" aria-current="page">Services</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link" aria-current="page">Services &amp; Pricing</a></li>
                     <li class="nav-item"><a href="booking.html" class="nav-link">Booking</a></li>
                     <li class="nav-item"><a href="pet-care.html" class="nav-link">Pet care</a></li>
                     <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
@@ -39,41 +39,102 @@
         </header>
 
         <section class="content services-content">
-            <h2>Our Daycare Services</h2>
-            <p>
-                At Paws &amp; Play, we provide a safe, caring and enjoyable environment for your pets.
-                Explore our daycare services below.
-            </p>
+            <h2>Explore Our Services</h2>
+            <p>Find the right care for your pet, compare base prices and choose a service to book.</p>
+            <p><strong>Project demo:</strong> Durations are estimates. Additional treatments and their prices are illustrative, not real clinic offers.</p>
 
-            <!-- Service pricing cards -->
-            <div class="services-grid">
-                <article class="service-card">
-                    <h3>Full-Day Dog Daycare</h3>
-                    <p>A full day of supervised playtime, social activities, exercise, rest periods and attentive care.
-                    </p>
-                    <p class="service-price">€30 / day</p>
-                </article>
+            <!-- GRP10-28: Categorised services, pricing and service-specific booking links -->
+            <section class="service-category" aria-labelledby="daycare-heading">
+                <h3 id="daycare-heading">Daycare</h3>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <h4>Full-Day Dog Daycare</h4>
+                        <p>A full day of supervised playtime, social activities, exercise, rest periods and attentive care.</p>
+                        <p><strong>Estimated duration:</strong> Full day, up to 8 hours</p>
+                        <p class="service-price">Base price: €30 / day</p>
+                        <a class="service-book-button" href="booking.html?service=Full-Day%20Dog%20Daycare#new-booking" aria-label="Book Now: Full-Day Dog Daycare">Book Now</a>
+                    </article>
+                    <article class="service-card">
+                        <h4>Half-Day Dog Daycare</h4>
+                        <p>Up to four hours of supervised play, exercise and social interaction in a safe environment.</p>
+                        <p><strong>Estimated duration:</strong> Up to 4 hours</p>
+                        <p class="service-price">Base price: €18 / session</p>
+                        <a class="service-book-button" href="booking.html?service=Half-Day%20Dog%20Daycare#new-booking" aria-label="Book Now: Half-Day Dog Daycare">Book Now</a>
+                    </article>
+                    <article class="service-card">
+                        <h4>Puppy Daycare</h4>
+                        <p>Gentle socialisation, supervised playtime and rest breaks for young puppies.</p>
+                        <p><strong>Estimated duration:</strong> Full day, up to 8 hours</p>
+                        <p class="service-price">Base price: €25 / day</p>
+                        <a class="service-book-button" href="booking.html?service=Puppy%20Daycare#new-booking" aria-label="Book Now: Puppy Daycare">Book Now</a>
+                    </article>
+                </div>
+            </section>
 
-                <article class="service-card">
-                    <h3>Half-Day Dog Daycare</h3>
-                    <p>Up to four hours of supervised play, exercise and social interaction in a safe environment.</p>
-                    <p class="service-price">€18 / session</p>
-                </article>
+            <section class="service-category" aria-labelledby="everyday-care-heading">
+                <h3 id="everyday-care-heading">Everyday Care</h3>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <h4>Pet Care and Feeding</h4>
+                        <p>Personalised feeding, fresh drinking water and attentive care according to your pet’s daily needs.</p>
+                        <p><strong>Estimated duration:</strong> 30 minutes</p>
+                        <p class="service-price">Base price: €15 / session</p>
+                        <a class="service-book-button" href="booking.html?service=Pet%20Care%20and%20Feeding#new-booking" aria-label="Book Now: Pet Care and Feeding">Book Now</a>
+                    </article>
+                </div>
+            </section>
 
-                <article class="service-card">
-                    <h3>Puppy Daycare</h3>
-                    <p>Special care for young puppies, including gentle socialisation, supervised playtime and rest
-                        breaks.</p>
-                    <p class="service-price">€25 / day</p>
-                </article>
+            <section class="service-category" aria-labelledby="grooming-heading">
+                <h3 id="grooming-heading">Grooming</h3>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <h4>Full Pet Grooming</h4>
+                        <p>Bathing, brushing, nail trimming and basic coat care.</p>
+                        <p><strong>Estimated duration:</strong> 60 minutes</p>
+                        <p class="service-price">Base price: €55 / session</p>
+                        <a class="service-book-button" href="booking.html?service=Full%20Pet%20Grooming#new-booking" aria-label="Book Now: Full Pet Grooming">Book Now</a>
+                    </article>
+                </div>
+            </section>
 
-                <article class="service-card">
-                    <h3>Pet Care and Feeding</h3>
-                    <p>Personalised feeding, fresh drinking water and attentive care according to your pet's daily
-                        needs.</p>
-                    <p class="service-price">€15 / session</p>
-                </article>
-            </div>
+            <section class="service-category" aria-labelledby="training-heading">
+                <h3 id="training-heading">Training</h3>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <h4>Basic Pet Training</h4>
+                        <p>An introductory session covering basic commands and positive reinforcement.</p>
+                        <p><strong>Estimated duration:</strong> 45 minutes</p>
+                        <p class="service-price">Base price: €35 / session</p>
+                        <a class="service-book-button" href="booking.html?service=Basic%20Pet%20Training#new-booking" aria-label="Book Now: Basic Pet Training">Book Now</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="service-category" aria-labelledby="vaccinations-heading">
+                <h3 id="vaccinations-heading">Vaccinations</h3>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <h4>Routine Vaccination</h4>
+                        <p>A routine vaccination appointment with a veterinary professional.</p>
+                        <p><strong>Estimated duration:</strong> 30 minutes</p>
+                        <p class="service-price">Base price: €45 / visit</p>
+                        <a class="service-book-button" href="booking.html?service=Routine%20Vaccination#new-booking" aria-label="Book Now: Routine Vaccination">Book Now</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="service-category" aria-labelledby="dental-heading">
+                <h3 id="dental-heading">Dental</h3>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <h4>Dental Check-up</h4>
+                        <p>An examination of your pet’s teeth and gums by a veterinary professional.</p>
+                        <p><strong>Estimated duration:</strong> 30 minutes</p>
+                        <p class="service-price">Base price: €40 / visit</p>
+                        <a class="service-book-button" href="booking.html?service=Dental%20Check-up#new-booking" aria-label="Book Now: Dental Check-up">Book Now</a>
+                    </article>
+                </div>
+            </section>
 
             <!-- Opening hours table -->
             <section class="services-info" aria-labelledby="hours-heading">
@@ -99,16 +160,16 @@
             <!-- Contact link box -->
             <section class="services-info" aria-labelledby="contact-heading">
                 <h2 id="contact-heading">Contact Information</h2>
-                <p>Have questions about our daycare services, pricing or availability? Our team is happy to help you.
+                <p>Have questions about our pet care services, pricing or availability? Our team is happy to help you.
                 </p>
                 <p>Visit our <a href="contact.html">Contact page</a> for contact details and enquiries.</p>
             </section>
 
             <!-- Call to action button to booking page -->
             <div class="services-booking">
-                <h2>Ready to Book Daycare?</h2>
-                <p>Give your pet a safe and enjoyable daycare experience.</p>
-                <a href="booking.html" class="service-book-button">Book Daycare</a>
+                <h2>Ready to Book a Service?</h2>
+                <p>Choose a service and an appointment date that suits you.</p>
+                <a href="booking.html" class="service-book-button">View Booking Calendar</a>
             </div>
         </section>
     </main>

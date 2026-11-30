@@ -254,7 +254,7 @@
         <section class="page-banner">
             <h1>Booking &amp; Appointments</h1>
             <p>
-                Book daycare services and manage your
+                Book pet care services and manage your
                 upcoming appointments.
             </p>
         </section>
@@ -266,7 +266,7 @@
             <nav class="nav" aria-label="Main navigation">
                 <ul class="nav-list">
                     <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
-                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services &amp; Pricing</a></li>
                     <li class="nav-item"><a href="booking.html" class="nav-link" aria-current="page">Booking</a></li>
                     <li class="nav-item"><a href="pet-care.html" class="nav-link">Pet care</a></li>
                     <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
@@ -286,7 +286,7 @@
             <div class="booking-intro">
                 <h2>Welcome to Paws &amp; Play</h2>
                 <p>
-                    Schedule daycare for your pet or view,
+                    Schedule pet care for your pet or view,
                     cancel and reschedule existing appointments.
                 </p>
             </div>
@@ -333,7 +333,7 @@
             <section id="new-booking"
                 class="booking-panel">
 
-                <h2>Book a Daycare Service</h2>
+                <h2>Book a Pet Care Service</h2>
 
                 <form id="booking-form"
                     class="booking-form">
@@ -367,7 +367,7 @@
 
                     <div class="booking-field">
                         <label for="service">
-                            Daycare Service
+                            Pet Care Service
                         </label>
 
                         <select id="service"
@@ -392,6 +392,22 @@
 
                             <option value="Pet Care and Feeding">
                                 Pet Care and Feeding - €15
+                            </option>
+
+                            <option value="Full Pet Grooming">
+                                Full Pet Grooming - €55
+                            </option>
+
+                            <option value="Basic Pet Training">
+                                Basic Pet Training - €35
+                            </option>
+
+                            <option value="Routine Vaccination">
+                                Routine Vaccination - €45
+                            </option>
+
+                            <option value="Dental Check-up">
+                                Dental Check-up - €40
                             </option>
                         </select>
                     </div>
@@ -1141,10 +1157,21 @@
             handleNavigation
         );
 
+        // GRP10-28: Preselect a valid service from a Services & Pricing link.
+        function preselectService() {
+            const requestedService = new URLSearchParams(window.location.search).get("service");
+            const serviceSelect = document.getElementById("service");
+            if (requestedService && Array.from(serviceSelect.options).some(option => option.value === requestedService)) {
+                serviceSelect.value = requestedService;
+                showPanel("booking");
+            }
+        }
+
         // Initial page setup
         loadAppointments();
         setMinimumDates();
         handleNavigation();
+        preselectService();
     </script>
 
 </body>

@@ -784,3 +784,11 @@ body:has(#logged-out:target) #account-forms {
         padding: 5px 10px;
     }
 }
+
+/* GRP10-28: Service category and card layout */
+.service-category { margin-top: 30px; }
+.service-category .services-grid { margin-top: 15px; }
+.service-category .service-card { display: flex; flex-direction: column; align-items: flex-start; }
+.service-category .service-card h4 { font-size: 1.15rem; margin-bottom: 12px; }
+.service-category .service-book-button { margin-top: auto; }
+.service-category .service-book-button:focus-visible { outline: 3px solid #2C2C2C; outline-offset: 3px; }
