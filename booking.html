@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,13 +6,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
         content="Book and manage daycare appointments at Paws & Play.">
-    <title>Booking & Appointments | Paws & Play</title>
+    <title>Booking &amp; Appointments | Paws &amp; Play</title>
 
     <link rel="stylesheet" href="css/styles.css">
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
 
     <style>
         /* GRP10-27: Booking and appointment management */
+
+        .account-demo-panel summary {
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .account-demo-panel .demo-note {
+            margin-top: 15px;
+        }
 
         .booking-intro {
             margin-bottom: 25px;
@@ -244,7 +252,7 @@
 
         <!-- Page banner -->
         <section class="page-banner">
-            <h1>Booking & Appointments</h1>
+            <h1>Booking &amp; Appointments</h1>
             <p>
                 Book daycare services and manage your
                 upcoming appointments.
@@ -253,40 +261,22 @@
 
         <!-- Header and navigation -->
         <header class="header">
-            <input type="checkbox"
-                id="open-menu"
-                class="menu-toggle">
-
-            <label for="open-menu"
-                class="menu-icon"
-                aria-label="Toggle navigation menu">
-                &#9776;
-            </label>
-
+            <input type="checkbox" id="open-menu" class="menu-toggle">
+            <label for="open-menu" class="menu-icon" aria-label="Toggle navigation menu">&#9776;</label>
             <nav class="nav" aria-label="Main navigation">
                 <ul class="nav-list">
-                    <li class="nav-item">
-                        <a href="index.html"
-                            class="nav-link">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="services.html"
-                            class="nav-link">Services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="booking.html"
-                            class="nav-link"
-                            aria-current="page">Booking</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="pet-care.html"
-                            class="nav-link">Pet care</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="contact.html"
-                            class="nav-link">Contact</a>
-                    </li>
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="booking.html" class="nav-link" aria-current="page">Booking</a></li>
+                    <li class="nav-item"><a href="pet-care.html" class="nav-link">Pet care</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li class="nav-item"><a href="account.html" class="nav-link">Account</a></li>
                 </ul>
+                <div class="user-corner" aria-label="Account status">
+                    <span class="user-dot"></span>
+                    <span class="guest-badge">Guest (Demo)</span>
+                    <span class="booking-badge">Booking demo</span>
+                </div>
             </nav>
         </header>
 
@@ -307,9 +297,13 @@
                     This page stores example bookings only
                     in your current browser. No real
                     reservations are sent to the daycare,
-                    and customer login is not implemented.
+                    and these bookings are not linked to the account demo.
                 </p>
             </div>
+
+            <p class="booking-account-hint">
+                Visit <a href="account.html">Account</a> for the separate demo account.
+            </p>
 
             <!-- Tab navigation -->
             <nav class="booking-tabs"
@@ -539,6 +533,63 @@
 
             </section>
 
+            <!-- GRP10-15: original HTML/CSS account booking flow from main -->
+            <details class="booking-panel account-demo-panel">
+                <summary>Alternative: HTML/CSS account booking demo</summary>
+                <p class="demo-note"><strong>Demo only:</strong> This separate form opens a sample booking card on the account page. It does not save the details or create a browser-stored appointment.</p>
+                <form action="account.html#booking" method="get" class="demo-form">
+                    <div class="form-field">
+                        <label for="account-demo-service">Service *</label>
+                        <select id="account-demo-service" required>
+                            <option value="">Select a service</option>
+                            <option value="Full-Day Dog Daycare">Full-Day Dog Daycare - €30</option>
+                            <option value="Half-Day Dog Daycare">Half-Day Dog Daycare - €18</option>
+                            <option value="Puppy Daycare">Puppy Daycare - €25</option>
+                            <option value="Pet Care and Feeding">Pet Care and Feeding - €15</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="account-demo-booking-date">Date *</label>
+                        <input type="date" id="account-demo-booking-date" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="account-demo-pet-name">Pet Name *</label>
+                        <input type="text" id="account-demo-pet-name" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="account-demo-species">Species *</label>
+                        <select id="account-demo-species" required>
+                            <option value="">Select species</option>
+                            <option value="Dog">Dog</option>
+                            <option value="Cat">Cat</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="account-demo-owner-name">Owner’s Name *</label>
+                        <input type="text" id="account-demo-owner-name" autocomplete="name" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="account-demo-phone">Phone *</label>
+                        <input type="tel" id="account-demo-phone" autocomplete="tel" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="account-demo-email">Email *</label>
+                        <input type="email" id="account-demo-email" autocomplete="email" required>
+                    </div>
+
+                    <p class="form-hint">* Required fields.</p>
+
+                    <button type="submit" class="form-button">Open Account Booking Demo</button>
+                </form>
+            </details>
+
         </section>
 
     </main>
@@ -645,6 +696,7 @@
         function setMinimumDates() {
             const today = localDateString(new Date());
             bookingDate.min = today;
+            document.getElementById("account-demo-booking-date").min = today;
             rescheduleDate.min = today;
         }
 
