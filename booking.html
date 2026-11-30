@@ -11,243 +11,29 @@
     <link rel="stylesheet" href="css/styles.css">
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
 
-    <style>
-        /* GRP10-27: Booking and appointment management */
-
-        .account-demo-panel summary {
-            cursor: pointer;
-            font-weight: bold;
-        }
-
-        .account-demo-panel .demo-note {
-            margin-top: 15px;
-        }
-
-        .booking-intro {
-            margin-bottom: 25px;
-        }
-
-        .booking-tabs {
-            display: flex;
-            gap: 12px;
-            flex-wrap: wrap;
-            margin-bottom: 25px;
-        }
-
-        .booking-tab {
-            display: inline-block;
-            padding: 12px 20px;
-            background: #FFFDF0;
-            border: 1px solid #D8C8B3;
-            border-radius: 8px;
-            color: #2C2C2C;
-            text-decoration: none;
-            font: inherit;
-            font-weight: bold;
-            cursor: pointer;
-        }
-
-        .booking-tab:hover,
-        .booking-tab:focus-visible,
-        .booking-tab.active {
-            background: #B6533C;
-            color: white;
-        }
-
-        .booking-panel {
-            background: #FFFDF0;
-            border: 1px solid #E4D8C4;
-            padding: 25px;
-            border-radius: 10px;
-            margin-bottom: 25px;
-        }
-
-        .booking-panel h2 {
-            margin-bottom: 15px;
-        }
-
-        .booking-form {
-            display: grid;
-            gap: 15px;
-        }
-
-        .booking-field {
-            display: flex;
-            flex-direction: column;
-            gap: 5px;
-        }
-
-        .booking-field label {
-            font-weight: bold;
-        }
-
-        .booking-field input,
-        .booking-field select {
-            width: 100%;
-            padding: 12px;
-            border: 1px solid #CBBDA8;
-            border-radius: 6px;
-            background: white;
-            color: #2C2C2C;
-            font: inherit;
-        }
-
-        .booking-field input:focus,
-        .booking-field select:focus {
-            outline: 2px solid #B6533C;
-            outline-offset: 1px;
-        }
-
-        .booking-two-columns {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 15px;
-        }
-
-        .booking-button {
-            display: inline-block;
-            padding: 11px 18px;
-            background: #B6533C;
-            color: white;
-            border: none;
-            border-radius: 7px;
-            font: inherit;
-            font-weight: bold;
-            cursor: pointer;
-        }
-
-        .booking-button:hover,
-        .booking-button:focus-visible {
-            background: #873D2C;
-        }
-
-        .booking-button.secondary {
-            background: #EEE3D3;
-            color: #2C2C2C;
-        }
-
-        .booking-button.secondary:hover {
-            background: #DDCDB9;
-        }
-
-        .booking-button.danger {
-            background: #A52A2A;
-        }
-
-        .booking-button.danger:hover {
-            background: #7B2020;
-        }
-
-        .booking-actions {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin-top: 18px;
-        }
-
-        .booking-notice {
-            margin-bottom: 20px;
-            padding: 15px;
-            border-radius: 7px;
-            background: #F5E9D5;
-            border: 1px solid #DFCFB6;
-        }
-
-        .booking-message {
-            padding: 12px;
-            margin-bottom: 15px;
-            border-radius: 7px;
-            background: #E4F1E7;
-            color: #205A34;
-        }
-
-        .booking-message.error {
-            background: #FCE5E5;
-            color: #8B2020;
-        }
-
-        .appointment-list {
-            display: grid;
-            gap: 18px;
-        }
-
-        .appointment-card {
-            background: white;
-            border: 1px solid #DDD0BD;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
-        }
-
-        .appointment-card h3 {
-            margin-bottom: 12px;
-        }
-
-        .appointment-card p {
-            margin-bottom: 7px;
-        }
-
-        .appointment-status {
-            display: inline-block;
-            margin: 10px 0;
-            padding: 5px 12px;
-            border-radius: 20px;
-            background: #E2F2E4;
-            color: #236238;
-            font-size: 0.9rem;
-            font-weight: bold;
-        }
-
-        .booking-empty {
-            text-align: center;
-            padding: 35px 15px;
-            background: #F9F3E8;
-            border-radius: 8px;
-        }
-
-        .booking-empty p {
-            margin: 10px 0 20px;
-        }
-
-        .booking-demo-note {
-            font-size: 0.9rem;
-            color: #66594B;
-            margin-top: 15px;
-        }
-
-        [hidden] {
-            display: none !important;
-        }
-
-        @media (max-width: 600px) {
-            .booking-panel {
-                padding: 18px 15px;
-            }
-
-            .booking-two-columns {
-                grid-template-columns: 1fr;
-            }
-
-            .booking-tabs {
-                flex-direction: column;
-            }
-
-            .booking-tab {
-                text-align: center;
-            }
-
-            .booking-actions {
-                flex-direction: column;
-            }
-
-            .booking-actions button {
-                width: 100%;
-            }
-        }
-    </style>
 </head>
 
 <body>
+    <!-- Header and navigation -->
+    <header class="header">
+        <input type="checkbox" id="open-menu" class="menu-toggle" aria-label="Show navigation menu" aria-controls="main-navigation">
+        <label for="open-menu" class="menu-icon"><span aria-hidden="true">&#9776;</span> Menu</label>
+        <nav class="nav" id="main-navigation" aria-label="Main navigation">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="services.html" class="nav-link">Services &amp; Pricing</a></li>
+                <li class="nav-item"><a href="booking.html" class="nav-link" aria-current="page">Booking</a></li>
+                <li class="nav-item"><a href="pet-care.html" class="nav-link">Pet care</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="account.html" class="nav-link">Account</a></li>
+            </ul>
+            <div class="user-corner" aria-label="Account status">
+                <span class="user-dot"></span>
+                <span class="guest-badge">Guest (Demo)</span>
+                <span class="booking-badge">Booking demo</span>
+            </div>
+        </nav>
+    </header>
     <main>
 
         <!-- Page banner -->
@@ -259,26 +45,6 @@
             </p>
         </section>
 
-        <!-- Header and navigation -->
-        <header class="header">
-            <input type="checkbox" id="open-menu" class="menu-toggle">
-            <label for="open-menu" class="menu-icon" aria-label="Toggle navigation menu">&#9776;</label>
-            <nav class="nav" aria-label="Main navigation">
-                <ul class="nav-list">
-                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
-                    <li class="nav-item"><a href="services.html" class="nav-link">Services &amp; Pricing</a></li>
-                    <li class="nav-item"><a href="booking.html" class="nav-link" aria-current="page">Booking</a></li>
-                    <li class="nav-item"><a href="pet-care.html" class="nav-link">Pet care</a></li>
-                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
-                    <li class="nav-item"><a href="account.html" class="nav-link">Account</a></li>
-                </ul>
-                <div class="user-corner" aria-label="Account status">
-                    <span class="user-dot"></span>
-                    <span class="guest-badge">Guest (Demo)</span>
-                    <span class="booking-badge">Booking demo</span>
-                </div>
-            </nav>
-        </header>
 
         <!-- Main content -->
         <section class="content">
