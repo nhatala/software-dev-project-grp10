@@ -11,6 +11,28 @@
 </head>
 
 <body>
+    <!-- Navigation bar and demo account indicator -->
+    <header class="header">
+        <input type="checkbox" id="open-menu" class="menu-toggle" aria-label="Show navigation menu" aria-controls="main-navigation">
+        <label for="open-menu" class="menu-icon"><span aria-hidden="true">&#9776;</span> Menu</label>
+        <nav class="nav" id="main-navigation" aria-label="Main navigation">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="services.html" class="nav-link">Services &amp; Pricing</a></li>
+                <li class="nav-item"><a href="booking.html" class="nav-link">Booking</a></li>
+                <li class="nav-item"><a href="pet-care.html" class="nav-link">Pet care</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="account.html" class="nav-link" aria-current="page">Account</a></li>
+            </ul>
+            <div class="user-corner" aria-label="Account status">
+                <span class="user-dot"></span>
+                <span class="guest-badge">Guest (Demo)</span>
+                <span class="logged-in-badge">Logged in: Demo User</span>
+                <span class="booking-badge">Booking demo</span>
+                <a href="#logged-out" class="logout-link">Log out</a>
+            </div>
+        </nav>
+    </header>
     <main>
         <!-- Page heading banner -->
         <section class="page-banner">
@@ -18,28 +40,6 @@
             <p>Manage your account and daycare bookings.</p>
         </section>
 
-        <!-- Navigation bar and demo account indicator -->
-        <header class="header">
-            <input type="checkbox" id="open-menu" class="menu-toggle">
-            <label for="open-menu" class="menu-icon" aria-label="Toggle navigation menu">&#9776;</label>
-            <nav class="nav" aria-label="Main navigation">
-                <ul class="nav-list">
-                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
-                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
-                    <li class="nav-item"><a href="booking.html" class="nav-link">Booking</a></li>
-                    <li class="nav-item"><a href="pet-care.html" class="nav-link">Pet care</a></li>
-                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
-                    <li class="nav-item"><a href="account.html" class="nav-link" aria-current="page">Account</a></li>
-                </ul>
-                <div class="user-corner" aria-label="Account status">
-                    <span class="user-dot"></span>
-                    <span class="guest-badge">Guest (Demo)</span>
-                    <span class="logged-in-badge">Logged in: Demo User</span>
-                    <span class="booking-badge">Booking demo</span>
-                    <a href="#logged-out" class="logout-link">Log out</a>
-                </div>
-            </nav>
-        </header>
         <!-- Account content -->
         <section class="content">
             <div id="logged-in" class="css-state-anchor"></div>
